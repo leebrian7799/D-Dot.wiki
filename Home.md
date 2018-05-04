@@ -1,5 +1,5 @@
 Welcome to the D-Dot wiki!
-* [MVP List](MVP-List.md)
+* [MVP List](MVP-List)
 * Database Schema
 * Routes
 * Sample State
