@@ -32,3 +32,4 @@ Name 	Type 	Constraint
 id 	integer 	not null
 tag_id 	integer 	not null
 question_id 	integer 	not null
+
