@@ -41,5 +41,6 @@
 | image_size  | integer     | not null    |
 | image_content_type     | string       | not null      |
 | author_id  | integer     | not null    |
+| commentIds  | array     |     |
 
 
