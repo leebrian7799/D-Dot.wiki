@@ -2,6 +2,6 @@ Welcome to the D-Dot wiki!
 * [MVP List](MVP-List)
 * [Database Schema](Database-Schema)
 * [Routes](Routes)
-* [Sample State] (Sample-State)
+* [Sample State](Sample-State)
 * [Component Hierarchy](Component-Hierarchy)
 * Wireframes
