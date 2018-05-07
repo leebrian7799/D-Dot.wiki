@@ -4,4 +4,4 @@ Welcome to the D-Dot wiki!
 * [Routes](Routes)
 * [Sample State](Sample-State)
 * [Component Hierarchy](Component-Hierarchy)
-* Wireframes
+* [Wireframes](Wireframes)
