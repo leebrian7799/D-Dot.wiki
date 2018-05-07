@@ -1,5 +1,5 @@
 # Features
-* A production README
+
 1. Hosting on Heroku
 2. New account creation, login, and guest/demo login
 3. Home Feed 
@@ -9,10 +9,10 @@
 * Profile Picture
 * Show uploaded pictures
 5. Post Pictures
-* Post pictures
-* Follows
-* Home Feed
-* Profile Page
+* Can upload pictures once logged in
+6. Follows
+* Follow other users
+7. Production README
 
 **Bonus**: Tags
 
