@@ -15,7 +15,6 @@ users
 
 session
 
-    GET /api/session
     POST /api/session
     DELETE /api/session
 
